@@ -1,0 +1,539 @@
+{
+  "common": {
+    "error": "Algo salió mal.",
+    "languageName": "Español",
+    "serverOnly": "Este comando solo se puede usar en un servidor.",
+    "noData": "No se encontraron datos.",
+    "na": "N/A",
+    "unknown": "Desconocido",
+    "yes": "Sí",
+    "no": "No",
+    "readMore": "Leer más",
+    "showLess": "Mostrar menos",
+    "apiError": "Error al recuperar datos de la API.",
+    "page": "Página"
+  },
+  "help": {
+    "title": "🌟 Yuna | Directorio de comandos",
+    "description": "Explora todas las categorías de comandos disponibles.",
+    "anime": "Anime y Manga",
+    "user": "Usuario y Perfil",
+    "leveling": "Sistema de niveles",
+    "fun": "Diversión y Juegos",
+    "reactions": "Reacciones",
+    "introDescription": "Welcome to the help center! Use the menu below to explore my features.\n\n**Privacy Note:** When you select a category, the details will be sent as an **ephemeral message**.",
+    "introFooter": "Select a category to view instructions",
+    "placeholder": "Choose a category to learn more...",
+    "animeDesc": "Search series, characters, and more",
+    "userDesc": "View avatars, banners, and info",
+    "levelingDesc": "Check your rank and progression",
+    "quotesTitle": "Quotes & Wisdom",
+    "quotesDesc": "Inspiration and random quotes",
+    "funDesc": "Shipping and interactive tests",
+    "reactionsDesc": "View all anime reaction commands",
+    "categories": {
+      "anime": {
+        "title": "⛩️ Anime & Manga Database",
+        "description": "Access detailed info from the world of Japanese media.",
+        "animeCmd": "Shows a complete overview of an anime.",
+        "characterCmd": "Find info and images of characters.",
+        "mangaCmd": "Displays details about manga."
+      },
+      "userinfo": {
+        "title": "👤 User Utilities",
+        "description": "Get insights into server members.",
+        "userinfoCmd": "View join dates, roles, and IDs.",
+        "avatarCmd": "Fetch full resolution profile picture.",
+        "bannerCmd": "Extract and display user banner."
+      },
+      "leveling": {
+        "title": "📊 Leveling & Experience",
+        "description": "Track your activity and compete with friends.",
+        "rankCmd": "Displays your personal rank card.",
+        "leaderboardCmd": "Top 10 most active members.",
+        "lvlhelpCmd": "Detailed guide for the leveling system.",
+        "levelsystemCmd": "Enable/disable the leveling system.",
+        "setChannelCmd": "Set the level-up announcement channel.",
+        "setRoleCmd": "Assign automatic role rewards.",
+        "setCooldownCmd": "Set XP cooldown (1-3600 sec).",
+        "modifyXpCmd": "Manually add or remove XP.",
+        "importCmd": "Import level data (Mee6/AmariBot)."
+      },
+      "quotes": {
+        "title": "📜 Inspiration & Quotes",
+        "quoteCmd": "Brings you a random anime quote."
+      },
+      "fun": {
+        "title": "🎮 Social Fun",
+        "shipCmd": "Love compatibility between two users.",
+        "reactCmd": "Sends an anime reaction GIF.",
+        "catCmd": "Random adorable cat image.",
+        "searchCmd": "Search for messages within the server."
+      },
+      "reactions": {
+        "title": "💖 Social Reactions",
+        "description": "Express yourself using these animated GIF commands.",
+        "available": "Available Reactions:",
+        "footer": "Usage: /react <command> @user"
+      }
+    }
+  },
+  "languages": {
+    "optionDescription": "Elige el idioma de tu bot",
+    "invalid": "Idioma no soportado. Disponible: Inglés, Español, Alemán y Ruso.",
+    "savedTitle": "Idioma guardado",
+    "savedDescription": "Tu idioma ahora está configurado a {{language}}.",
+    "current": "Idioma actual"
+  },
+  "support": {
+    "title": "Servidor de soporte",
+    "description": "Si necesitas ayuda, únete a unserem servidor de soporte",
+    "fieldName": "Enlace de soporte",
+    "footer": "Equipo de soporte"
+  },
+  "lvlhelp": {
+    "guideTitle": "🔰 Leveling System Guide",
+    "guideDescription": "Please select your preferred language from the dropdown below.",
+    "guideFooter": "Your progress is just a few messages away!",
+    "selectPlaceholder": "Select a language...",
+    "title": "🔰 Leveling System Help",
+    "description": "Earn XP by chatting and level up over time.",
+    "xpGainTitle": "📊 XP Gain — How XP is earned",
+    "xpGainValue": "You earn **1 XP** per message. A configurable cooldown (default: 60 seconds) prevents XP farming.",
+    "levelFormulaTitle": "📈 Level Formula — How levels are calculated",
+    "levelFormulaValue": "XP = max(1, floor(20 × level² − 40 × level + 55))",
+    "levelUpTitle": "🎉 Level-Up Notification",
+    "levelUpValue": "When you level up, the bot posts an announcement in the configured channel.",
+    "roleRewardsTitle": "🏅 Role Rewards",
+    "roleRewardsValue": "Admins can assign roles to specific level thresholds using `/set-level-role`.",
+    "adminSettingsTitle": "⚙️ Admin Settings",
+    "adminSettingsValue": "`/levelsystem`, `/setcooldown`, `/set-level-role`, `/set-levelup-channel`, `/modifyxp`, `/levelimport`.",
+    "userCommandsTitle": "📋 User Commands",
+    "userCommandsValue": "`/rank [user]`, `/leaderboard`."
+  },
+  "userinfo": {
+    "profileTitle": "{{username}}'s profile",
+    "user": "User",
+    "displayName": "Display Name",
+    "guildTag": "Guild Tag",
+    "bot": "Bot",
+    "accentColor": "Accent Color",
+    "badges": "Badges",
+    "accountCreated": "Account Created",
+    "guildTagTitle": "Guild Tag",
+    "tagName": "Tag Name",
+    "guildName": "Guild Name",
+    "guildId": "Guild ID",
+    "identityEnabled": "Identity Enabled",
+    "serverInfo": "Server Information",
+    "joinedServer": "Joined Server",
+    "nickname": "Nickname",
+    "highestRole": "Highest Role",
+    "serverBooster": "Server Booster",
+    "banner": "Banner",
+    "avatarUrl": "Avatar URL",
+    "bannerUrl": "Banner URL",
+    "guildTagBadge": "Guild Tag Badge",
+    "profile": "Profile",
+    "rawTitle": "Raw User Info",
+    "none": "None",
+    "unknown": "Unknown",
+    "yes": "Yes",
+    "no": "No",
+    "error": "There was an error while fetching the user info."
+  },
+  "serverinfo": {
+    "id": "ID",
+    "name": "Name",
+    "description": "Description",
+    "inviteCode": "Invite Code",
+    "inviteUrl": "Invite URL",
+    "created": "Created",
+    "createdRelative": "Created Relative",
+    "channel": "Channel",
+    "members": "Members",
+    "online": "Online",
+    "inviter": "Inviter",
+    "expires": "Expires",
+    "boosts": "Boosts",
+    "verification": "Verification",
+    "nsfwLevel": "NSFW Level",
+    "vanityUrl": "Vanity URL",
+    "featuresCount": "Features Count",
+    "rawTitle": "Raw Server Data",
+    "rawDescription": "Developer-style raw information for **{{guildName}}**.",
+    "rawFileNotice": "The full raw JSON is attached as a file below.",
+    "basicInfo": "Basic Information",
+    "inviteData": "Invite Data",
+    "serverDetails": "Server Details",
+    "features": "Features",
+    "banner": "Banner",
+    "openInvite": "Open Invite",
+    "iconUrl": "Icon URL",
+    "bannerUrl": "Banner URL",
+    "noServerDescription": "No server description.",
+    "noFeatures": "No features",
+    "featuresTitle": "{{guildName}} Features",
+    "invalidInvite": "Invalid invite or I could not fetch that server.",
+    "error": "An error occurred while building the server info: {{message}}",
+    "verificationLevel": {
+      "0": "None",
+      "1": "Low",
+      "2": "Medium",
+      "3": "High",
+      "4": "Very High"
+    },
+    "nsfwLevelType": {
+      "0": "Default",
+      "1": "Explicit",
+      "2": "Safe",
+      "3": "Age Restricted"
+    }
+  },
+  "quote": {
+    "format": "💬 \"{{content}}\"",
+    "attribution": "— **{{character}}** ({{anime}})",
+    "unknownCharacter": "Unknown Character",
+    "unknownAnime": "Unknown Anime",
+    "notFound": "❌ No se encontró ninguna cita.",
+    "apiError": "❌ Error al cargar la cita.",
+    "nextQuote": "Siguiente cita"
+  },
+  "reactions": {
+    "hug": {
+      "target": "🤗 {{user}} hugs {{target}}!",
+      "solo": "🫂 {{user}} needs a hug..."
+    },
+    "kiss": {
+      "target": "😘 {{user}} kisses {{target}}!",
+      "solo": "💋 {{user}} blows a kiss..."
+    },
+    "slap": {
+      "target": "💥 {{user}} slaps {{target}}!",
+      "solo": "💥 {{user}} slaps the air..."
+    },
+    "pat": {
+      "target": "🥰 {{user}} pats {{target}}!",
+      "solo": "🥰 {{user}} pats themselves"
+    },
+    "cuddle": {
+      "target": "🫂 {{user}} cuddles {{target}}!",
+      "solo": "🫂 {{user}} wants to cuddle..."
+    },
+    "poke": {
+      "target": "👉 {{user}} pokes {{target}}!",
+      "solo": "👉 {{user}} pokes nothing..."
+    },
+    "bite": {
+      "target": "🩸 {{user}} bites {{target}}!",
+      "solo": "🩸 {{user}} bites air..."
+    },
+    "tickle": {
+      "target": "🤣 {{user}} tickles {{target}}!",
+      "solo": "🤣 {{user}} laughs randomly"
+    },
+    "wave": {
+      "target": "👋 {{user}} waves at {{target}}!",
+      "solo": "👋 {{user}} waves..."
+    },
+    "highfive": {
+      "target": "✋ {{user}} high-fives {{target}}!",
+      "solo": "✋ {{user}} high-fives themselves"
+    },
+    "feed": {
+      "target": "🍓 {{user}} feeds {{target}}!",
+      "solo": "🍓 {{user}} eats alone..."
+    },
+    "wink": {
+      "target": "😉 {{user}} winks at {{target}}!",
+      "solo": "😉 {{user}} winks"
+    },
+    "smile": {
+      "target": "😊 {{user}} smiles at {{target}}!",
+      "solo": "😊 {{user}} smiles"
+    },
+    "blush": {
+      "target": "😳 {{user}} blushes at {{target}}!",
+      "solo": "😳 {{user}} is blushing..."
+    },
+    "cry": {
+      "target": "😭 {{user}} cries because of {{target}}...",
+      "solo": "😭 {{user}} cries..."
+    },
+    "dance": {
+      "target": "💃 {{user}} dances with {{target}}!",
+      "solo": "💃 {{user}} dances alone"
+    },
+    "yeet": {
+      "target": "💨 {{user}} YEETS {{target}}!",
+      "solo": "💨 {{user}} yeets something invisible"
+    },
+    "nom": {
+      "target": "🍖 {{user}} noms on {{target}}!",
+      "solo": "🍖 {{user}} is eating..."
+    },
+    "glomp": {
+      "target": "💥 {{user}} glomps {{target}}!",
+      "solo": "💥 {{user}} jumps around wildly"
+    },
+    "bonk": {
+      "target": "🔨 {{user}} bonks {{target}}!",
+      "solo": "🔨 {{user}} bonks themselves"
+    },
+    "kick": {
+      "target": "🦶 {{user}} kicks {{target}}!",
+      "solo": "🦶 {{user}} kicks air"
+    },
+    "punch": {
+      "target": "👊 {{user}} punches {{target}}!",
+      "solo": "👊 {{user}} shadowboxes"
+    },
+    "handhold": {
+      "target": "🤝 {{user}} holds {{target}}'s hand",
+      "solo": "🤝 {{user}} holds their own hand..."
+    },
+    "sleep": {
+      "target": "😴 {{user}} falls asleep next to {{target}}",
+      "solo": "😴 {{user}} falls asleep..."
+    },
+    "happy": {
+      "target": "😄 {{user}} is happy with {{target}}!",
+      "solo": "😄 {{user}} is happy!"
+    }
+  },
+  "anime": {
+    "score": "Puntuación",
+    "episodes": "Episodios",
+    "status": "Estado",
+    "genres": "Géneros",
+    "rating": "Calificación",
+    "unknownAnime": "Anime desconocido",
+    "noSynopsis": "Sin sinopsis disponible.",
+    "notFound": "❌ Anime no encontrado.",
+    "noSafeFound": "No se encontró un resultado de anime seguro.",
+    "nsfwOnly": "Este comando solo se puede usar en canales NSFW.",
+    "nsfwRestricted": "Este anime tiene restricción de edad y solo se puede mostrar en canales NSFW.",
+    "apiError": "❌ Error al cargar el anime.",
+    "readMore": "Leer más",
+    "firstPage": "Primera página",
+    "showLess": "Mostrar menos",
+    "nextPage": "Siguiente página",
+    "noDescription": "Sin sinopsis disponible.",
+    "moreInfo": "Más info"
+  },
+  "manga": {
+    "chapters": "Capítulos",
+    "volumes": "Volúmenes",
+    "score": "Puntuación",
+    "status": "Estado",
+    "notFound": "❌ Manga no encontrado.",
+    "noSynopsis": "Sin descripción disponible.",
+    "apiError": "❌ Error al cargar el manga.",
+    "unknownTitle": "Título desconocido",
+    "readMore": "Leer más",
+    "firstPage": "Primera página",
+    "showLess": "Mostrar menos",
+    "nextPage": "Siguiente página",
+    "noDescription": "Sin descripción disponible.",
+    "moreInfo": "Más info"
+  },
+  "character": {
+    "kanji": "Kanji",
+    "nicknames": "Apodos",
+    "favorites": "Favoritos",
+    "unknown": "Personaje desconocido",
+    "noBio": "Sin biografía disponible.",
+    "noMoreInfo": "Sin más información disponible.",
+    "notFound": "Personaje no encontrado.",
+    "moreInfo": "Más información",
+    "apiError": "❌ Error de API.",
+    "apiErrorSearch": "❌ Error de API al buscar el personaje.",
+    "readMore": "Leer más",
+    "firstPage": "Primera página",
+    "showLess": "Mostrar menos",
+    "nextPage": "Siguiente página",
+    "noDescription": "Sin descripción disponible."
+  },
+  "about": {
+    "profileTitle": "Perfil de {{username}}",
+    "uptime": "Tiempo de actividad",
+    "servers": "Servidores",
+    "host": "Host",
+    "developedBy": "Desarrollado por el equipo de desarrolladores de Yuna",
+    "buttonSupport": "Soporte"
+  },
+  "avatar": {
+    "title": "{{username}}'s Avatar",
+    "label": "Avatar URL",
+    "error": "Error fetching avatar."
+  },
+  "banner": {
+    "title": "{{username}}'s Banner",
+    "label": "Banner URL",
+    "noBanner": "User has no banner.",
+    "error": "Error fetching banner."
+  },
+  "badges": {
+    "title": "# Resumen de insignias de {{guild}}",
+    "staff": "Staff de Discord",
+    "partner": "Socios de Discord",
+    "hypesquad": "Eventos HypeSquad",
+    "brilliance": "Brilliance",
+    "bravery": "Bravery",
+    "balance": "Balance",
+    "bughuntergold": "Cazador de errores dorado",
+    "bughunter": "Cazador de errores",
+    "earlydev": "Desarrollador verificado temprano",
+    "alumni": "Alumni de programas de moderación",
+    "earlysupporter": "Partidarios tempranos",
+    "newMembers": "Nuevos miembros",
+    "boosters": "Boosters del servidor",
+    "totalMembers": "Miembros totales",
+    "scannedInfo": "- Escaneados **{{count}}** miembros (no bots)\n- Obtenido en vivo sin caché de base de datos"
+  },
+  "search": {
+    "queryLabel": "Query",
+    "userLabel": "User",
+    "channelLabel": "Channel",
+    "shownLabel": "Shown",
+    "totalLabel": "Total Matches",
+    "noFilters": "You need to provide at least one filter: `query`, `user`, or `channel`.",
+    "notReadyTitle": "Search Not Ready Yet",
+    "notReadyDesc": "This server has not been indexed for search yet.\nPlease try again in **{{seconds}} seconds**.",
+    "failedTitle": "Search Failed",
+    "forbiddenDesc": "I do not have permission to search messages here.\nMake sure the bot has **Read Message History** in the target channel.",
+    "genericError": "Something went wrong while trying to search messages.",
+    "statusLabel": "Status",
+    "noResultsTitle": "No Results Found",
+    "noResultsDesc": "No matching messages were found for your current filters.",
+    "filtersTitle": "Search Filters",
+    "resultsTitle": "Message Search",
+    "resultsDesc": "Here are the best matching messages I found.",
+    "footerLabel": "Search Results",
+    "authorLabel": "Author",
+    "sentLabel": "Sent",
+    "attachmentsLabel": "Attachments",
+    "resultLabel": "Result",
+    "jumpLabel": "Jump to message"
+  },
+  "setcooldown": {
+    "title": "Cooldown de XP actualizado",
+    "description": "El cooldown de XP ahora está configurado en **{{seconds}} segundos**."
+  },
+  "levelsystem": {
+    "enabled": "✅ Sistema de niveles activado.",
+    "disabled": "❌ Sistema de niveles desactivado.",
+    "serverOnly": "Este comando debe usarse en un servidor.",
+    "error": "❌ Ocurrió un error al actualizar el sistema de niveles."
+  },
+  "setLevelRole": {
+    "success": "✅ Rol {{role}} configurado para el nivel **{{level}}**",
+    "serverOnly": "Este comando debe usarse en un servidor.",
+    "error": "❌ Ocurrió un error al configurar el rol de nivel."
+  },
+  "setLevelupChannel": {
+    "success": "✅ Canal de subida de nivel configurado en {{channel}}",
+    "serverOnly": "Este comando debe usarse en un servidor.",
+    "error": "❌ Ocurrió un error al configurar el canal de subida de nivel."
+  },
+  "levelimport": {
+    "noData": "No se encontraron datos de importación.",
+    "success": "✅ Se importaron **{{count}} usuarios** de **{{source}}**"
+  },
+  "confess": {
+    "noChannel": "No hay canal de confesiones configurado.",
+    "banned": "Estás bloqueado del sistema de confesiones.",
+    "channelNotFound": "Canal de confesiones no encontrado.",
+    "title": "Confesión #{{id}}",
+    "footer": "Confesión anónima",
+    "buttonReply": "Responder",
+    "buttonReport": "Reportar",
+    "sent": "Tu confesión fue enviada de forma anónima como #{{id}}."
+  },
+  "confessReply": {
+    "notFound": "Confesión no encontrada.",
+    "title": "Respuesta a la Confesión #{{id}}",
+    "footer": "Respuesta anónima",
+    "sent": "Respuesta enviada de forma anónima."
+  },
+  "confessban": {
+    "success": "{{tag}} ha sido bloqueado del sistema de confesiones."
+  },
+  "confessunban": {
+    "success": "{{tag}} ha sido desbloqueado del sistema de confesiones."
+  },
+  "ban": {
+    "successTitle": "User Banned",
+    "successDesc": "{{user}} has been banned from the server.\nReason: {{reason}}",
+    "errorTitle": "Error Banning User",
+    "errorDesc": "Failed to ban {{user}}. Please ensure I have the necessary permissions and try again.",
+    "noReason": "No reason provided"
+  },
+  "kick": {
+    "successTitle": "User Kicked",
+    "successDesc": "{{user}} has been kicked from the server.\nReason: {{reason}}",
+    "hierarchyErrorTitle": "User Hierarchy Error",
+    "hierarchyErrorDesc": "User is higher in hierarchy than you.",
+    "permissionErrorTitle": "Permission Error",
+    "permissionErrorDesc": "The bot does not have permission to kick this user.",
+    "selfErrorTitle": "Self Error",
+    "selfErrorDesc": "You can't kick yourself.",
+    "noReason": "No reason provided"
+  },
+  "unban": {
+    "successTitle": "User Unbanned",
+    "successDesc": "{{user}} has been unbanned from the server.\nReason: {{reason}}",
+    "errorTitle": "Error Unbanning User",
+    "errorDesc": "Failed to unban {{user}}. Please ensure I have the necessary permissions and try again.",
+    "noReason": "No reason provided"
+  },
+  "cat": {
+    "title": "¡Miau! 🐱",
+    "descSelf": "🐱 **{{author}}** está mirando un gatito adorable!",
+    "descTarget": "🐱 **{{author}}** le muestra un gatito adorable a **{{target}}**! *¡Miau!*",
+    "footer": "Impulsado por TheCatAPI",
+    "error": "Lo siento, no pude encontrar gatos ahora mismo. ¡Deben estar durmiendo! 😴"
+  },
+  "leaderboard": {
+    "title": "🏆 Tabla de clasificación",
+    "empty": "Todavía no hay datos en la clasificación.",
+    "level": "Nivel",
+    "xp": "XP"
+  },
+  "modifyxp": {
+    "titleAdd": "XP añadida",
+    "titleRemove": "XP eliminada",
+    "descAdd": "Se han añadido **{{amount}} XP** a {{user}} correctamente.",
+    "descRemove": "Se han eliminado **{{amount}} XP** de {{user}} correctamente.",
+    "fieldXp": "XP actual",
+    "fieldLevel": "Nivel actual",
+    "serverOnly": "Este comando solo se puede usar en un servidor.",
+    "error": "No se pudo modificar la XP."
+  },
+  "premium": {
+    "title": "✨ Estado Premium",
+    "hasPremium": "✅ Actualmente tienes Premium.",
+    "noPremium": "❌ Aún no tienes Premium.\n\nObtén Premium abajo.",
+    "buttonGet": "Obtener Premium",
+    "buttonSupport": "Servidor de soporte"
+  },
+  "ship": {
+    "title": "👫 Ship",
+    "noPremium": "⭐ Ambos usuarios necesitan Premium para usar este comando.",
+    "error": "❌ No se pudo generar el ship."
+  },
+  "vote": {
+    "titleVote": "Vota por mí ❤️",
+    "titleRegistered": "✅ ¡Voto registrado!",
+    "descriptionVote": "Haz clic aquí para votar:\nhttps://top.gg/bot/1485836706883043478/vote\n\n¡Recibirás un recordatorio cada 12 horas!",
+    "descriptionRegistered": "¡Gracias por votar!\n\nTe recordaré de nuevo en **12 horas**.",
+    "checkDMs": "📩 ¡Revisa tus mensajes directos!",
+    "errorVote": "❌ Error al verificar el voto."
+  },
+  "rank": {
+    "serverOnly": "Este comando solo se puede usar en un servidor."
+  },
+  "review": {
+    "channelSet": "Canal de confesiones establecido en {{channel}}."
+  }
+}
